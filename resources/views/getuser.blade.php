@@ -1,0 +1,1 @@
+<h1>I am dynamic view {{$name}}</h1>

@@ -1,0 +1,63 @@
+01_laravel_13/
+│
+├── app/                        ← Core application code
+│   ├── Http/                   ← Controllers, Middleware, Requests
+│   ├── Models/                 ← Eloquent models (database table classes)
+│   └── Providers/              ← Service providers (boot/register services)
+│
+├── bootstrap/                  ← App initialization
+│   ├── app.php                 ← Creates the Laravel application instance
+│   ├── providers.php           ← Auto-discovered providers list
+│   └── cache/                  ← Cached config/routes for performance
+│
+├── config/                     ← All configuration files
+│   ├── app.php                 ← App name, timezone, locale, etc.
+│   ├── database.php            ← DB connections (MySQL, SQLite, etc.)
+│   ├── auth.php                ← Auth guards and providers
+│   ├── mail.php, queue.php...  ← Other service configs
+│
+├── database/                   ← Database related files
+│   ├── migrations/             ← Table creation/modification scripts
+│   ├── seeders/                ← Seed dummy data into DB
+│   └── factories/              ← Generate fake model data for testing
+│
+├── public/                     ← Web server document root (only this is public)
+│   ├── index.php               ← Entry point for ALL requests
+│   ├── build/                  ← Compiled CSS/JS assets (Vite output)
+│   └── favicon.ico, .htaccess
+│
+├── resources/                  ← Frontend source files
+│   ├── views/                  ← Blade templates (.blade.php)
+│   ├── css/                    ← Source CSS (Tailwind/plain)
+│   └── js/                     ← Source JS (Vue/Alpine/plain)
+│
+├── routes/                     ← URL routing definitions
+│   ├── web.php                 ← Browser routes (with sessions, CSRF)
+│   └── console.php             ← Artisan command routes
+│
+├── storage/                    ← App-generated files (not public)
+│   ├── app/                    ← Uploaded files
+│   ├── framework/              ← Cache, sessions, compiled views
+│   └── logs/                   ← laravel.log lives here
+│
+├── tests/                      ← Automated tests
+│   ├── Feature/                ← Full request/response tests
+│   └── Unit/                   ← Pure unit tests
+│
+├── vendor/                     ← Composer packages (don't edit)
+├── .env                        ← Environment variables (DB, APP_KEY, etc.)
+├── artisan                     ← CLI entry point (php artisan ...)
+├── composer.json               ← PHP dependencies
+├── package.json                ← JS dependencies (npm)
+└── vite.config.js              ← Vite bundler config
+
+
+Folder	What you touch most
+app/Http/Controllers	Write your controller logic here
+resources/views	Write your Blade HTML templates here
+routes/web.php	Define your URLs here
+app/Models	Write Eloquent model classes here
+database/migrations	Create/modify DB tables here
+.env	Set DB credentials, app name, etc.
+
+php artisan make:controller UserController
